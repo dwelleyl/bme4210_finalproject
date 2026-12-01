@@ -1,0 +1,39 @@
+BME 4210 - MULTI-COLOR 3MF PRINTING GUIDE
+=======================================
+
+Original segmentation: C:\Users\dwelleyl\OneDrive - Milwaukee School of Engineering\Desktop\BMEFinalproject\step2_testedmodels\model_wholeBody_ct_segm\forprint\s1144_forprintlabels.nii
+Uniform scale factor: 0.16129
+Final dimensions (X x Y x Z): 42.26 x 63.23 x 60.00 mm
+
+PART / SUGGESTED COLOR LEGEND
+  Label_1_Red: Red (#E84540FF); 100000 triangles [WARNING: 9 nonmanifold/boundary edges]
+  Label_2_Blue: Blue (#3B7DEBFF); 100000 triangles
+  Label_3_Gold: Gold (#F5B826FF); 81408 triangles
+  Label_4_Green: Green (#36AB5CFF); 54316 triangles
+  Label_5_Purple: Purple (#9959D4FF); 100000 triangles [WARNING: 6 nonmanifold/boundary edges]
+  Label_6_Orange: Orange (#FC7826FF); 16212 triangles
+
+BAMBU STUDIO (required steps)
+1. Open the .3mf model. If prompted, choose to import the geometry.
+2. Keep labels together as ONE multi-part object / assembly.
+3. If a standard-3MF color import dialog produces surface painting,
+   Cancel that color mapping. Assign filament by PART instead.
+4. Expand the object tree, select each label/part, and assign a
+   corresponding filament that is loaded in the AMS.
+5. Under Strength, set SPARSE INFILL DENSITY = 100% (GLOBAL).
+   Remove any part-specific infill overrides.
+6. Set necessary support / orientation and choose your printer,
+   nozzle, filament types, and process preset.
+7. Slice. In Preview, inspect many layers, especially inner parts.
+   Check assigned colors, actual solid toolpaths, supports, size,
+   estimated time, and purge/waste before sending to the printer.
+8. Save the project FROM BAMBU STUDIO to retain machine settings.
+
+IMPORTANT:
+- 100% infill is a SLICER setting, not a geometry setting in 3MF.
+- One enclosed mesh is a solid region, but omitted labels still
+  leave empty spaces. Some features might be too small to print.
+- Display colors do NOT automatically select real AMS spools.
+- Several labels may require more filaments than are available.
+- The model uses NIfTI voxel spacing, but not its patient/world
+  orientation transform. Re-orient in Bambu Studio if necessary.
