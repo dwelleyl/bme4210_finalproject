@@ -2,22 +2,22 @@
 
 Group: Lauren Dwelley, Nolan Frey, Radhika Pawar, Anay Amoah
 
-**Presentation and Excel files:**
+**Presentation and Excel Files:**
 
 - BME4210_FinalProject_modelcomparison.xlsx - This has 2 sheets. The first sheet contains a table of the training data used for the pre-trained segmentation models we tested. The second sheet contains the model-to-model comparison images.
   
 - bme4210_finalproject_presentation.pptx - Presentation for this project. It includes slides for the clinical scenario & anatomical structure choice, tested model training data, model selection & segmentation quality checks, final segmentation, 3D volume & printed phantom, optical CT acquisition & reconstruction, and a scan of our final 3D volume. 
 
 
-## Distinct and connected abdominal structures
+## Distinct & Connected Abdominal Structures
 We focused on the lung upper lobes, lung lower lobes, the lung's right middle lobe, and the trachea.
 
 
-## Clinical scenario
+## Clinical Scenario
 The clinical scenario is planning radiation therapy, specifically conventional radiation therapy. 
 Our shared Word document contains the clinical workflow, segmentation use, and the accuracy/completeness the clinical task demands. 
 
-## Models tested
+## Models Tested
 The following models were used to segment the dataset S1144: 
 - Whole Body CT Segmentation
 - Segmentation
@@ -28,10 +28,10 @@ The following models were used to segment the dataset S1144:
 
 The segmentations from the Whole Body CT Segmentation model used to make the 3FM file, as well as the 3FM file itself, are in model_wholeBody_ct_segm/wholebody_lunglobes_trachea
 
-## Chosen Model
+## Final Model
 We chose the Whole Body CT Segmentation model. It segmented the lung upper lobes, lung middle lobe, lung lower lobes, and trachea. We used this to create our phantom model. 
 
-## Segmentation quality assessment
+## Segmentation Quality Assessment
 
 1. Model-to-model comparison - compared the Whole Body CT segmentation model and the Segmentation model segmentation masks for slice 114 for all 3 views. The comparison images are in the Excel sheet, and descriptions are in the Word document.
 2. Robustness check - Ran the chosen segmentation model on the dataset S1353. 
@@ -42,7 +42,7 @@ We chose the Whole Body CT Segmentation model. It segmented the lung upper lobes
 
 We used the segmentations from the Whole Body CT segmentation model. We created a volume in MATLAB with these segmentations. Then we imported it into Bamboo Studio to slice the volume for printing. We used the Bambu Lab X2D printer to print the 3D model.
 
-## Optical CT data
+## Optical CT Data
 
 We used the OCT scanner to scan our 3D model.
 
