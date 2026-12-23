@@ -2,9 +2,10 @@
 
 **Project Done by:** Lauren Dwelley, Nolan Frey, Radhika Pawar, Anay Amoah
 
-### Presentation and Excel file
+**Presentation and Excel files:**
 
 - BME4210_FinalProject_modelcomparison.xlsx - This has 2 sheets. The first sheet contains a table of the training data used for the pre-trained segmentation models we tested. The second sheet contains the model-to-model comparison images.
+  
 - bme4210_finalproject_presentation.pptx - Presentation for this project. It includes slides for the clinical scenario & anatomical structure choice, tested model training data, model selection & segmentation quality checks, final segmentation, 3D volume & printed phantom, optical CT acquisition & reconstruction, and a scan of our final 3D volume. 
 
 
