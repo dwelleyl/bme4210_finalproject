@@ -10,6 +10,7 @@ Lauren Dwelley, Nolan Frey, Radhika Pawar, Anay Amoah
 
 ## Distinct and connected abdominal structures
 We focused on the lung upper lobes, lung middle lobe, lung lower lobes, and trachea.
+**contribution: ** Lauren Dwelley
 
 ## Clinical scenario
 The clinical scenario is planning radiation therapy, specifically conventional radiation therapy. 
@@ -43,3 +44,5 @@ We used the segmentations from the Whole Body CT segmentation model. We created 
 ## Optical CT data
 
 We used the OCT scanner to scan our 3D model.
+
+
