@@ -1,6 +1,6 @@
-# BME 4210 - final project
+# BME 4210 - Final Project
 
-Lauren Dwelley, Nolan Frey, Radhika Pawar, Anay Amoah
+**Project Done by:** Lauren Dwelley, Nolan Frey, Radhika Pawar, Anay Amoah
 
 ### Presentation and Excel file
 
@@ -44,5 +44,32 @@ We used the segmentations from the Whole Body CT segmentation model. We created 
 ## Optical CT data
 
 We used the OCT scanner to scan our 3D model.
+
+### Contribution by Section 
+
+Clinical Scenario & Anatomical Structure Choice - Lauren Dwelley 
+
+Model Testing 
+- Whole Body CT segmentation model & Segmentation model - Lauren Dwelley
+- VISTA-3D model - Nolan Frey
+- Lung Nodule CT Detection model - Radhika Pawar
+
+Segmentation Quality Check 
+- Model-to-model comparison - Lauren Dwelley
+- Robustness check - Lauren Dwelley
+- Slice-to-slice comparison - Nolan Frey
+
+3D Model Print 
+- Converting MONAI Labels to 3MF file - Lauren Dwelley  
+- Importing volume and configuring settings in Bamboo Studio - Nolan Frey
+- Volume cuts/slices for printing - Anay Amoah
+
+Optical CT Acquisition, Reconstruction, & 3D display of Reconstruction Volume 
+- OCT Scan - Nolan Frey & Radhika Pawar
+- Reconstruction - Radhika Pawar
+- Displaying 3D Reconstruction Volume - Radhika Pawar 
+
+
+
 
 
