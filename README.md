@@ -1,6 +1,6 @@
 # BME 4210 - Final Project
 
-**Project Done by:** Lauren Dwelley, Nolan Frey, Radhika Pawar, Anay Amoah
+Group: Lauren Dwelley, Nolan Frey, Radhika Pawar, Anay Amoah
 
 **Presentation and Excel files:**
 
