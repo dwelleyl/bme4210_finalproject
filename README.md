@@ -14,7 +14,7 @@ The following models were used to segment the dataset S1144:
 - Versatile Imaging Segmentation and Annotation (VISTA-3D)
 - Lung_nodule_ct_detection
 
-**NOTE:** The models above were tested for segmenting the lung nodes and trachea. We tested the Swin UNETR BTCV segmentation model, but it did not include lung nodes, so it cannot be in the final list. 
+**NOTE:** The models above were tested for segmenting the lung nodes and trachea. We tested the Swin UNETR BTCV segmentation model, but it did not include lung nodes, so we did not include it in the final presentation.  
 
 The segmentations from the Whole Body CT Segmentation model used to make the 3FM file, as well as the 3FM file itself, are in model_wholeBody_ct_segm/wholebody_lunglobes_trachea
 
@@ -23,6 +23,11 @@ We chose the Whole Body CT Segmentation model. It segmented the lung upper lobes
 
 ## Segmentation quality assessment
 
-- Model-to-model comparison - comparison images are on the shared Excel sheet and descriptions are on the shared Word document 
-- Robustness check - Ran the chosen segmentation model on the dataset S1353
-- METHOD 3 -- **Still need**
+1. Model-to-model comparison - compared the Whole Body CT segmentation model and the Segmentation model segmentation masks for slice 114 for all 3 views. The comparison images are in the Excel sheet, and descriptions are in the Word document.
+2. Robustness check - Ran the chosen segmentation model on the dataset S1353. 
+3. Slice-by-slice comparison - compared segmentation images from the Whole Body CT Segmentation, VISTA 3D, and Lung Nodule CT Detection models.
+
+
+## 3D Model 
+
+We used the segmentations from the Whole Body CT segmentation model. We created a volume in MATLAB with these segmentations. Then we imported it into Bamboo Studio to slice the volume for printing. We used the Bambu Lab X2D printer to print the 3D model.
