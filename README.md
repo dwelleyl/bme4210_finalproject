@@ -10,7 +10,7 @@ Group: Lauren Dwelley, Nolan Frey, Radhika Pawar, Anay Amoah
 
 
 ## Distinct and connected abdominal structures
-We focused on the lung upper lobes, lung middle lobe, lung lower lobes, and trachea.
+We focused on the lung upper lobes, lung lower lobes, the lung's right middle lobe, and the trachea.
 
 
 ## Clinical scenario
@@ -62,8 +62,8 @@ Segmentation Quality Check
 
 3D Model Print 
 - Converting MONAI Labels to 3MF file - Lauren Dwelley  
-- Importing volume and configuring settings in Bamboo Studio - Nolan Frey
-- Volume cuts/slices for printing - Anay Amoah
+- Importing volume & configuring settings in Bamboo Studio - Nolan Frey
+- Volume cuts/slices for printing - Nolan Frey & Anay Amoah
 
 Optical CT Acquisition, Reconstruction, & 3D display of Reconstruction Volume 
 - OCT Scan - Nolan Frey & Radhika Pawar
