@@ -46,7 +46,10 @@ We used the segmentations from the Whole Body CT segmentation model. We created 
 
 We used the OCT scanner to scan our 3D model.
 
-### Contribution by Section 
+
+
+
+## Contribution by Section 
 
 Clinical Scenario & Anatomical Structure Choice - Lauren Dwelley 
 
